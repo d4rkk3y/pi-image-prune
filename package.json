@@ -1,0 +1,40 @@
+{
+  "name": "pi-image-prune",
+  "version": "0.1.0",
+  "description": "pi coding agent extension: keep only the most recent N images in the message history sent to the model",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "images",
+    "vision"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/d4rkk3y/pi-image-prune"
+  },
+  "homepage": "https://github.com/d4rkk3y/pi-image-prune#readme",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "changelogPath": "./CHANGELOG.md"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit --strict --skipLibCheck --allowImportingTsExtensions --module nodenext --moduleResolution nodenext --target esnext --types node index.ts prune.ts test/prune.test.ts test/integration.test.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "typescript": "^5.9.3"
+  }
+}
